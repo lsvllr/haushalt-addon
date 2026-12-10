@@ -1,7 +1,7 @@
 # Version setzt die GitHub Action bei jedem Build auf das Tag des Images (sha-<7 Zeichen>).
 name: Haushalt
 description: Aufgaben, Einkauf, Ausgaben und Wohnkosten für das Zuhause
-version: "sha-dbb292c"
+version: "sha-9c8a76c"
 slug: haushalt
 url: https://github.com/lsvllr/haushalt-addon
 arch:
@@ -27,6 +27,8 @@ options:
   secret_key: ""
   reminder_hour: 8
   cron_token: ""
+  # Abruf des App-Logs von außen (GET /api/logs mit „Authorization: Bearer <log_token>“), leer = gesperrt.
+  log_token: ""
   admin_password: ""
   gemini_api_key: ""
   allow_legacy_sessions: true
@@ -39,6 +41,7 @@ schema:
   secret_key: password?
   reminder_hour: int(0,23)
   cron_token: password?
+  log_token: password?
   admin_password: password?
   gemini_api_key: password?
   allow_legacy_sessions: bool

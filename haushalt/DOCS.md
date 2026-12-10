@@ -9,6 +9,9 @@
   einmal am Tag je Zuhause. War der Pi zu der Zeit aus, kommt sie nach dem Start am selben Tag.
 - **cron_token**: optional. Nur nötig, um `POST /cron/reminders` von außen auszulösen (Test mit `?force=1`).
   Eine HA-Automation dafür braucht es nicht mehr; eine bestehende schadet nicht (kein doppelter Versand).
+- **log_token**: optional. Erlaubt den Abruf des App-Logs von außen (`GET /api/logs` mit
+  `Authorization: Bearer <log_token>`), etwa für die Fehlersuche mit Claude. Leer = gesperrt. Ansehen geht
+  auch ohne Token in der App unter Mehr → Protokoll.
 - **admin_password**: Passwort für `/admin` (Einladungslinks).
 - **gemini_api_key**: für den Bon-Scan.
 - **allow_legacy_sessions**: alte Sitzungen aus der Zeit vor den Zuhause zulassen.
