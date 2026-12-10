@@ -1,7 +1,7 @@
 # Version setzt die GitHub Action bei jedem Build auf das Tag des Images (sha-<7 Zeichen>).
 name: Haushalt
 description: Aufgaben, Einkauf, Ausgaben und Wohnkosten für das Zuhause
-version: "sha-9c8a76c"
+version: "sha-6f4f9d3"
 slug: haushalt
 url: https://github.com/lsvllr/haushalt-addon
 arch:
